@@ -237,7 +237,7 @@ const FoodAndDrinks: React.FC = () => {
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {/* Bites Menu (formerly Appetizers) */}
+              {/* Bites Menu */}
               <div className="bg-[#222222] border border-[#333333] rounded-xl p-5 hover:border-[#E1017D]/40 transition-colors">
                 <div className="flex items-center justify-between mb-4">
                   <div>
