@@ -134,7 +134,7 @@ const FoodAndDrinks: React.FC = () => {
             <p className="text-sm text-gray-400 mt-1">
               {activeFilter === 'drinks'
                 ? 'Upload dedicated menu images for Cocktails and Beer.'
-                : 'Upload dedicated menu images for Appetizers and Main Course.'}
+                : 'Upload dedicated menu image for Bites.'}
             </p>
           </div>
 
@@ -237,11 +237,11 @@ const FoodAndDrinks: React.FC = () => {
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {/* Appetizers Menu */}
+              {/* Bites Menu (formerly Appetizers) */}
               <div className="bg-[#222222] border border-[#333333] rounded-xl p-5 hover:border-[#E1017D]/40 transition-colors">
                 <div className="flex items-center justify-between mb-4">
                   <div>
-                    <h3 className="text-base font-semibold text-white">Appetizers</h3>
+                    <h3 className="text-base font-semibold text-white">Bites</h3>
                   </div>
                   <span className="text-xs text-[#E1017D] bg-[#E1017D]/10 border border-[#E1017D]/30 px-2.5 py-0.5 rounded-full font-medium">
                     Street Food
@@ -251,8 +251,8 @@ const FoodAndDrinks: React.FC = () => {
                   key="appetizers-input"
                   value={menuImages.appetizers || ''}
                   onChange={(url) => handleImageChange('appetizers', url)}
-                  label="Appetizers Menu Image"
-                  hint="Upload image for appetizers menu (JPG, PNG, WebP)"
+                  label="Bites Menu Image"
+                  hint="Upload image for bites menu (JPG, PNG, WebP)"
                   placeholder="Paste image URL or click Upload"
                   showPreview={true}
                   previewHeight="h-72"
@@ -261,7 +261,7 @@ const FoodAndDrinks: React.FC = () => {
                 />
               </div>
 
-              {/* Main Course Menu */}
+              {/* Main Course Menu - commented out for now
               <div className="bg-[#222222] border border-[#333333] rounded-xl p-5 hover:border-[#E1017D]/40 transition-colors">
                 <div className="flex items-center justify-between mb-4">
                   <div>
@@ -284,6 +284,7 @@ const FoodAndDrinks: React.FC = () => {
                   objectFit="contain"
                 />
               </div>
+              */}
             </div>
           )}
 
